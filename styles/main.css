@@ -263,11 +263,11 @@ button {
   box-shadow: 0 1px 4px rgba(8, 59, 88, 0.08);
 }
 .brand-badge img {
-  height: 56px;
+  height: 44px;
   width: auto;
 }
 @media (min-width: 960px) {
-  .brand-badge img { height: 64px; }
+  .brand-badge img { height: 48px; }
 }
 
 .header-right {
@@ -284,7 +284,7 @@ button {
   .desktop-nav {
     display: flex;
     align-items: center;
-    gap: 0;
+    gap: 4px;
     margin-right: 12px;
   }
 }
@@ -292,7 +292,7 @@ button {
 .nav-link {
   display: inline-flex;
   align-items: center;
-  padding: 8px 10px;
+  padding: 8px 14px;
   border-radius: var(--radius-pill);
   font-size: 14px;
   font-weight: 500;
@@ -906,11 +906,11 @@ button {
   height: 100%;
   border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 12px 26px rgba(0, 114, 189, 0.18);
-  transition: box-shadow 0.3s ease, outline-color 0.3s ease;
+  box-shadow: 0 12px 28px rgba(9, 58, 87, 0.14);
+  transition: box-shadow 0.3s ease;
 }
 .segmen-card:hover {
-  outline: 2px solid var(--bjs-blue-hover);
+  box-shadow: 0 16px 36px rgba(9, 58, 87, 0.22);
 }
 .segmen-photo-wrap {
   position: relative;
@@ -921,7 +921,6 @@ button {
   background-color: #EDF2F5;
 }
 .segmen-photo {
-  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -933,7 +932,7 @@ button {
 }
 .segmen-photo--contain {
   object-fit: contain;
-  padding: 8px;
+  padding: 16px;
   background-color: #EDF2F5;
 }
 .segmen-card:hover .segmen-photo {
@@ -948,8 +947,10 @@ button {
   display: flex;
   flex-direction: column;
   padding: 24px;
-  background-color: var(--bjs-blue-bright);
+  background: linear-gradient(165deg, var(--bjs-blue-bright) 0%, #005FA3 100%);
+  box-shadow: 0 12px 26px rgba(0, 114, 189, 0.18);
   color: #FFFFFF;
+  transition: transform 0.2s ease;
 }
 
 .segmen-icon {
@@ -966,7 +967,7 @@ button {
 
 .segmen-title {
   font-size: 19px;
-  font-weight: 600;
+  font-weight: 800;
   letter-spacing: -0.01em;
   color: #FFFFFF;
   text-shadow: none;
@@ -976,7 +977,6 @@ button {
   margin-top: 10px;
   flex: 1 1 auto;
   font-size: 13.5px;
-  font-weight: 500;
   line-height: 1.62;
   color: rgba(255, 255, 255, 0.90);
 }
@@ -1047,17 +1047,13 @@ button {
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 .filter-pill:hover {
-  border-color: var(--bjs-blue-hover);
-  color: var(--bjs-blue-bright);
+  border-color: var(--blue-mid);
+  color: var(--blue-mid);
 }
 .filter-pill.is-active {
-  background-color: var(--bjs-blue-bright);
-  border-color: var(--bjs-blue-hover);
+  background: linear-gradient(135deg, #0EA5E9 0%, #0284C7 100%);
+  border-color: #0284C7;
   color: #FFFFFF;
-}
-.filter-pill:focus-visible {
-  outline: 2px solid var(--yellow);
-  outline-offset: 2px;
 }
 
 /* Carousel Wrapper */
@@ -1111,17 +1107,16 @@ button {
   height: 100%;
   padding: 132px 20px 20px;
   border-radius: var(--radius-lg);
-  background-color: var(--bjs-blue-bright);
+  background: linear-gradient(160deg, #38BDF8 0%, #0EA5E9 42%, #0284C7 100%);
   color: #FFFFFF;
-  box-shadow: 0 12px 26px rgba(0, 114, 189, 0.18);
-  transition: transform 0.24s ease, outline-color 0.24s ease;
+  box-shadow: 0 14px 30px -10px rgba(2, 132, 199, 0.32);
+  transition: transform 0.24s ease;
 }
 @media (min-width: 640px) {
   .product-card { padding: 146px 22px 22px; }
 }
 .product-card:hover {
   transform: translateY(-4px);
-  outline: 2px solid var(--bjs-blue-hover);
 }
 
 .product-cutout {
@@ -1155,15 +1150,15 @@ button {
 }
 .product-meta {
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.11em;
-  color: rgba(255, 255, 255, 0.9);
+  color: #FEF3C7;
 }
 .product-name {
   margin-top: 5px;
   font-size: 17px;
-  font-weight: 600;
+  font-weight: 700;
   color: #FFFFFF;
   text-shadow: 0 1px 2px rgba(3, 80, 128, 0.24);
 }
@@ -1171,7 +1166,6 @@ button {
   margin-top: 6px;
   font-size: 12.5px;
   line-height: 1.55;
-  font-weight: 500;
   color: rgba(255, 255, 255, 0.96);
 }
 
@@ -1191,10 +1185,6 @@ button {
   background-color: var(--yellow);
   border-color: var(--yellow);
   color: #092130;
-}
-.product-wa-circle:focus-visible {
-  outline: 2px solid var(--yellow);
-  outline-offset: 2px;
 }
 
 /* Carousel Arrows */
@@ -1940,13 +1930,9 @@ button {
   color: var(--blue-mid);
 }
 .activity-pill.is-active {
-  background-color: var(--bjs-blue-bright);
-  border-color: var(--bjs-blue-hover);
+  background: linear-gradient(135deg, #0EA5E9 0%, #0284C7 100%);
+  border-color: #0284C7;
   color: #FFFFFF;
-}
-.activity-pill:focus-visible {
-  outline: 2px solid var(--yellow);
-  outline-offset: 2px;
 }
 
 .activities-grid {
@@ -2005,11 +1991,11 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center;
   transition: transform 0.45s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 .activity-photo--top {
-  object-position: center 20%;
+  object-position: center 18%;
 }
 .activity-card:hover .activity-photo {
   transform: scale(1.05);
