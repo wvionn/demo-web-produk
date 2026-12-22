@@ -325,11 +325,132 @@
     getState: () => ({ currentStop, totalStops, autoActive: autoTimer !== null, isHovering, isFocused })
   };
 
-  // Footer category shortcuts activate the matching filter smoothly
+  // Footer & segment category shortcuts activate the matching filter smoothly
   document.querySelectorAll('[data-filter-target]').forEach(link => {
     link.addEventListener('click', function () {
       const targetCat = this.getAttribute('data-filter-target');
       if (targetCat) applyFilter(targetCat);
     });
+  });
+
+  // 5. Activities Gallery Category Filter (#aktivitas)
+  const activityPills = Array.from(document.querySelectorAll('.activity-pill'));
+  const activityItems = Array.from(document.querySelectorAll('.activity-item'));
+
+  function applyActivityFilter(category) {
+    activityPills.forEach(btn => {
+      const active = btn.dataset.activityFilter === category;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-selected', active ? 'true' : 'false');
+    });
+
+    activityItems.forEach(item => {
+      const match = category === 'semua' || item.dataset.activityCat === category;
+      item.classList.toggle('is-hidden', !match);
+    });
+  }
+
+  activityPills.forEach(btn => {
+    btn.addEventListener('click', () => applyActivityFilter(btn.dataset.activityFilter || 'semua'));
+  });
+
+  // 6. Accessible Lightbox Modal (supports #aktivitas, #standar facilities & #sertifikasi docs)
+  const lightbox = document.getElementById('bjs-lightbox');
+  const lbStage = document.getElementById('lightbox-stage');
+  const lbImg = document.getElementById('lightbox-img');
+  const lbBadge = document.getElementById('lightbox-badge');
+  const lbCounter = document.getElementById('lightbox-counter');
+  const lbTitle = document.getElementById('lightbox-title');
+  const lbCaption = document.getElementById('lightbox-caption');
+  const lbClose = document.getElementById('lightbox-close');
+  const lbPrev = document.getElementById('lightbox-prev');
+  const lbNext = document.getElementById('lightbox-next');
+
+  let lbGroupTriggers = [];
+  let lbIndex = 0;
+  let lbLastFocus = null;
+
+  function isTriggerVisible(el) {
+    const parentItem = el.closest('.activity-item');
+    return !parentItem || !parentItem.classList.contains('is-hidden');
+  }
+
+  function renderLightboxItem() {
+    const trigger = lbGroupTriggers[lbIndex];
+    if (!trigger || !lbImg) return;
+    const src = trigger.dataset.lightboxSrc || '';
+    const title = trigger.dataset.lightboxTitle || '';
+    const caption = trigger.dataset.lightboxCaption || '';
+    const badge = trigger.dataset.lightboxBadge || 'Dokumentasi';
+    const isDoc = trigger.dataset.lightboxDoc === 'true';
+
+    lbImg.src = src;
+    lbImg.alt = title;
+    if (lbStage) lbStage.classList.toggle('is-doc', isDoc);
+    if (lbBadge) lbBadge.textContent = badge;
+    if (lbTitle) lbTitle.textContent = title;
+    if (lbCaption) lbCaption.textContent = caption;
+    if (lbCounter) lbCounter.textContent = (lbIndex + 1) + ' / ' + lbGroupTriggers.length;
+
+    const multi = lbGroupTriggers.length > 1;
+    if (lbPrev) lbPrev.classList.toggle('is-hidden', !multi);
+    if (lbNext) lbNext.classList.toggle('is-hidden', !multi);
+  }
+
+  function openLightbox(trigger) {
+    if (!lightbox || !trigger) return;
+    const group = trigger.dataset.lightboxGroup || 'default';
+    lbGroupTriggers = Array.from(
+      document.querySelectorAll('[data-lightbox-group="' + group + '"]')
+    ).filter(isTriggerVisible);
+    lbIndex = Math.max(0, lbGroupTriggers.indexOf(trigger));
+    lbLastFocus = trigger;
+
+    renderLightboxItem();
+    lightbox.hidden = false;
+    document.body.style.overflow = 'hidden';
+    if (lbClose) lbClose.focus();
+  }
+
+  function closeLightbox() {
+    if (!lightbox || lightbox.hidden) return;
+    lightbox.hidden = true;
+    document.body.style.overflow = '';
+    if (lbLastFocus && typeof lbLastFocus.focus === 'function') {
+      lbLastFocus.focus();
+    }
+  }
+
+  function stepLightbox(delta) {
+    if (!lbGroupTriggers.length) return;
+    lbIndex = (lbIndex + delta + lbGroupTriggers.length) % lbGroupTriggers.length;
+    renderLightboxItem();
+  }
+
+  document.querySelectorAll('[data-lightbox-src]').forEach(trigger => {
+    trigger.addEventListener('click', () => openLightbox(trigger));
+  });
+
+  if (lbClose) lbClose.addEventListener('click', closeLightbox);
+  if (lbPrev) lbPrev.addEventListener('click', () => stepLightbox(-1));
+  if (lbNext) lbNext.addEventListener('click', () => stepLightbox(1));
+
+  if (lightbox) {
+    lightbox.addEventListener('click', function (ev) {
+      if (ev.target && ev.target.getAttribute('data-lightbox-close') === 'true') {
+        closeLightbox();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', function (ev) {
+    if (!lightbox || lightbox.hidden) return;
+    if (ev.key === 'Escape') {
+      closeLightbox();
+    } else if (ev.key === 'ArrowLeft') {
+      stepLightbox(-1);
+    } else if (ev.key === 'ArrowRight') {
+      stepLightbox(1);
+    }
   });
 })();
