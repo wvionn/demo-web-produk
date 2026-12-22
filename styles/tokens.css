@@ -1,0 +1,41 @@
+/* ==========================================================================
+   PT Bhineka Jaya Sentosa — Design Tokens
+   Strict Blue-Yellow Brand Palette + Exclusive WhatsApp Green
+   ========================================================================== */
+
+:root {
+  /* Brand Colors */
+  --bjs-navy: #093A57;
+  --bjs-navy-deep: #06293E;
+  --bjs-blue: #0A6B99;
+  --bjs-blue-hover: #08567C;
+  --bjs-blue-soft: #E3F1F8;
+  --bjs-yellow: #F2B705;
+  --bjs-yellow-ink: #092130;
+
+  /* Exclusive WhatsApp Action Color */
+  --wa-green: #0B7A53;
+  --wa-green-hover: #086343;
+
+  /* Neutral Surfaces & Text */
+  --bjs-surface: #FFFFFF;
+  --bjs-surface-ice: #F4F8FB;
+  --bjs-surface-tint: #EBF3F8;
+  --bjs-ink: #0B2230;
+  --bjs-ink-soft: #254050;
+  --bjs-muted: #4D6575;
+  --bjs-border: #D4E1E9;
+  --bjs-border-soft: #E3EDF3;
+
+  /* Typography */
+  --font-display: "Archivo", "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --header-height: 76px;
+  --container-max: 1280px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+}

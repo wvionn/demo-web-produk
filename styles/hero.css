@@ -1,0 +1,236 @@
+/* ==========================================================================
+   Hero Section (#beranda) — Pure CSS Radial Navy + 2-Layer Stacked Stage
+   Zero curtain image, guaranteed visible H1, unified matte tabletop
+   ========================================================================== */
+
+.bjs-hero {
+  position: relative;
+  padding-top: 48px;
+  padding-bottom: 0;
+  overflow-x: clip;
+  background: radial-gradient(circle at 50% 42%, #115882 0%, #093A57 62%, #06293E 100%);
+  color: #FFFFFF;
+}
+
+.bjs-hero__content {
+  position: relative;
+  z-index: 5;
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 28px;
+  padding-inline: 20px;
+}
+
+.bjs-hero__eyebrow {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bjs-yellow);
+}
+
+.bjs-hero__title {
+  margin-top: 12px;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #FFFFFF;
+}
+
+.bjs-hero__subtitle {
+  margin: 12px auto 24px;
+  max-width: 58ch;
+  font-size: clamp(0.9375rem, 1.15vw, 1.03125rem);
+  line-height: 1.6;
+  color: rgba(230, 243, 250, 0.88);
+}
+
+.bjs-hero__ctas {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Unified Dark-Blue Matte Tabletop Product Stage */
+.hero-stage {
+  position: relative;
+  padding-top: 12px;
+  padding-bottom: 34px;
+  background: linear-gradient(180deg, rgba(6, 41, 62, 0) 0%, #062B42 42%, #052235 100%);
+}
+
+.hero-stage__inner {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: clamp(12px, 3vw, 28px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Back Layer: 6 Arched Snack Pouches */
+.hero-stage__back {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(4px, 1.1vw, 14px);
+  transform: translate3d(calc(var(--px, 0) * -5px), calc(var(--py, 0) * -2.5px), 0);
+  transition: transform 0.35s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: transform;
+}
+
+.hero-stage__back::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: -6px;
+  height: 24px;
+  z-index: -1;
+  background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(2, 12, 20, 0.56) 0%, rgba(2, 12, 20, 0) 74%);
+  pointer-events: none;
+}
+
+.hero-pouch {
+  flex: 0 1 auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hero-pouch img {
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  filter: brightness(0.93) drop-shadow(0 12px 16px rgba(0, 0, 0, 0.36));
+}
+
+/* Subtle arch: center ~10% taller than outer pouches */
+.hero-pouch--outer img {
+  height: clamp(148px, 19.5vw, 224px);
+}
+
+.hero-pouch--mid img {
+  height: clamp(156px, 20.6vw, 236px);
+}
+
+.hero-pouch--center img {
+  height: clamp(164px, 21.8vw, 248px);
+}
+
+/* Front Layer: 4 Symmetrical Sealed Meal Trays Overlapping Pouch Base */
+.hero-stage__front {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin-top: -62px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(8px, 1.4vw, 18px);
+  transform: translate3d(calc(var(--px, 0) * 10px), calc(var(--py, 0) * 4px), 0);
+  transition: transform 0.35s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: transform;
+}
+
+.hero-stage__front::after {
+  content: "";
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  bottom: -10px;
+  height: 28px;
+  z-index: -1;
+  background: radial-gradient(ellipse 50% 50% at 50% 50%, rgba(1, 10, 17, 0.72) 0%, rgba(1, 10, 17, 0) 72%);
+  pointer-events: none;
+}
+
+.hero-tray {
+  flex: 0 1 auto;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hero-tray img {
+  height: clamp(108px, 13.5vw, 160px);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 18px rgba(0, 0, 0, 0.42));
+}
+
+.hero-tray--inner img {
+  height: clamp(114px, 14.3vw, 168px);
+}
+
+/* Tablet refinement */
+@media (max-width: 1023px) {
+  .hero-stage__front {
+    margin-top: -54px;
+  }
+}
+
+/* Mobile (375px–639px): compact balanced composition, zero horizontal overflow */
+@media (max-width: 639px) {
+  .bjs-hero {
+    padding-top: 32px;
+  }
+
+  .bjs-hero__content {
+    margin-bottom: 20px;
+  }
+
+  .bjs-hero__title {
+    font-size: clamp(1.75rem, 7.2vw, 2.15rem);
+  }
+
+  .bjs-hero__ctas .bjs-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .hero-stage {
+    padding-top: 8px;
+    padding-bottom: 26px;
+  }
+
+  .hero-mob-hide {
+    display: none;
+  }
+
+  .hero-stage__back {
+    gap: 6px;
+  }
+
+  .hero-pouch--outer img,
+  .hero-pouch--mid img {
+    height: 126px;
+  }
+
+  .hero-pouch--center img {
+    height: 138px;
+  }
+
+  .hero-stage__front {
+    margin-top: -36px;
+    gap: 8px;
+  }
+
+  .hero-tray img,
+  .hero-tray--inner img {
+    height: 78px;
+  }
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .hero-stage__back,
+  .hero-stage__front {
+    transform: none !important;
+  }
+}
