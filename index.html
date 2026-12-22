@@ -5,548 +5,639 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <title>PT Bhineka Jaya Sentosa — Pasokan Makanan Siap Saji, Ransum &amp; Snacks B2B</title>
-  <meta name="description" content="PT Bhineka Jaya Sentosa (BJS) menyediakan pasokan distribusi makanan siap saji retort, paket ransum lapangan, dan keripik buah vacuum-fried untuk distributor, institusi, dan proyek operasional." />
+  <meta name="description" content="PT Bhineka Jaya Sentosa menyediakan distribusi makanan siap saji retort, paket ransum lapangan, dan camilan keripik buah untuk distributor, proyek operasional, serta pengadaan institusi." />
   <meta name="theme-color" content="#093A57" />
+  <link rel="icon" type="image/png" href="assets/logo-bjs.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles/tokens.css" />
-  <link rel="stylesheet" href="styles/base.css" />
-  <link rel="stylesheet" href="styles/header-drawer.css" />
-  <link rel="stylesheet" href="styles/hero.css" />
-  <link rel="stylesheet" href="styles/sections.css" />
+  <link rel="stylesheet" href="styles/main.css" />
   <script src="scripts/main.js" defer></script>
 </head>
 <body>
+  <a href="#utama" class="skip-link">Lompat ke konten utama</a>
 
-<a href="#utama" class="sr-only skip-link">Lompat ke konten utama</a>
-
-<!-- ======================= 1. HEADER (1 HEADER, 1 LOGO, ZERO DUPLICATION) ======================= -->
-<header id="site-header" class="bjs-header">
-  <div class="bjs-header__inner">
-    <a href="#beranda" class="bjs-header__brand" aria-label="PT Bhineka Jaya Sentosa — Beranda">
-      <img src="assets/logo-bjs.png" width="435" height="409" alt="PT Bhineka Jaya Sentosa"
-           class="bjs-header__logo" fetchpriority="high" loading="eager" decoding="async" />
-    </a>
-
-    <div class="bjs-header__actions">
-      <a id="header-wa-btn"
-         href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk."
-         target="_blank" rel="noopener" class="bjs-header__wa">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/>
-        </svg>
-        <span class="bjs-header__wa-full">Hubungi WA</span>
-        <span class="bjs-header__wa-short">WA</span>
+  <!-- ======================= 1. HEADER ======================= -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand-badge" aria-label="PT Bhineka Jaya Sentosa — Beranda">
+        <img src="assets/logo-bjs.png" width="411" height="385" alt="PT Bhineka Jaya Sentosa" fetchpriority="high" loading="eager" decoding="async" />
       </a>
 
-      <button id="drawer-open-btn" type="button" class="bjs-header__menu-btn"
-              aria-expanded="false" aria-controls="bjs-drawer" aria-label="Buka menu navigasi">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-             stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="18" x2="21" y2="18" />
-        </svg>
-      </button>
-    </div>
-  </div>
-</header>
+      <div class="header-right">
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+          <a href="#beranda" class="nav-link">Beranda</a>
+          <a href="#segmen" class="nav-link">Segmen</a>
+          <a href="#katalog" class="nav-link">Katalog</a>
+          <a href="#tentang" class="nav-link">Tentang</a>
+          <a href="#standar" class="nav-link">Standar Proses</a>
+        </nav>
 
-<!-- ======================= 2. RIGHT SLIDE-OVER SIDEBAR DRAWER ======================= -->
-<div id="bjs-drawer-overlay" class="bjs-drawer__overlay" aria-hidden="true"></div>
-<aside id="bjs-drawer" class="bjs-drawer" role="dialog" aria-modal="true" aria-labelledby="bjs-drawer-title" aria-hidden="true">
-  <div class="bjs-drawer__header">
-    <span id="bjs-drawer-title" class="bjs-drawer__title">Menu Navigasi</span>
-    <button id="drawer-close-btn" type="button" class="bjs-drawer__close" aria-label="Tutup menu navigasi">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-           stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-        <line x1="18" y1="6" x2="6" y2="18" />
-        <line x1="6" y1="6" x2="18" y2="18" />
-      </svg>
-    </button>
-  </div>
+        <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk." target="_blank" rel="noopener" class="btn btn--wa header-wa-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+          <span class="label-full">Hubungi WA</span>
+          <span class="label-short">WA</span>
+        </a>
 
-  <nav class="bjs-drawer__nav" aria-label="Navigasi halaman utama">
-    <a href="#beranda" class="bjs-drawer__link is-active" aria-current="page">Beranda</a>
-    <a href="#segmen" class="bjs-drawer__link">Segmen</a>
-    <a href="#katalog" class="bjs-drawer__link">Katalog</a>
-    <a href="#tentang" class="bjs-drawer__link">Tentang</a>
-    <a href="#standar" class="bjs-drawer__link">Standar Proses</a>
-    <a href="#cara-pesan" class="bjs-drawer__link">Cara Pesan</a>
-  </nav>
-
-  <div class="bjs-drawer__footer">
-    <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk."
-       target="_blank" rel="noopener" class="bjs-btn bjs-btn--wa-solid bjs-btn--full">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/>
-      </svg>
-      <span>Hubungi WhatsApp</span>
-    </a>
-    <p class="bjs-drawer__hours tabular-nums">
-      Senin – Jumat: 08.00 – 17.00 WIB<br />
-      Sabtu: 08.00 – 13.00 WIB
-    </p>
-  </div>
-</aside>
-
-<main id="utama">
-
-<!-- ======================= 3. HERO (#beranda) — PURE CSS RADIAL NAVY + 2-LAYER STAGE ======================= -->
-<section id="beranda" class="bjs-hero" aria-labelledby="hero-title">
-  <div class="bjs-hero__content">
-    <p class="bjs-hero__eyebrow">PT Bhineka Jaya Sentosa</p>
-    <h1 id="hero-title" class="bjs-hero__title">Pasokan Makanan Siap Saji, Ransum &amp; Snacks B2B</h1>
-    <p class="bjs-hero__subtitle">
-      Distribusi produk pangan siap simpan retort, paket ransum lapangan, dan camilan buah renyah untuk distributor, proyek operasional, serta pengadaan institusi.
-    </p>
-    <div class="bjs-hero__ctas">
-      <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk."
-         target="_blank" rel="noopener" class="bjs-btn bjs-btn--lg bjs-btn--wa-solid">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/>
-        </svg>
-        <span>Minta Penawaran WA</span>
-      </a>
-      <a href="#katalog" class="bjs-btn bjs-btn--lg bjs-btn--yellow-outline">
-        <span>Lihat Katalog Produk</span>
-        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="4" y1="10" x2="16" y2="10" />
-          <polyline points="11 5 16 10 11 15" />
-        </svg>
-      </a>
-    </div>
-  </div>
-
-  <!-- 2-Layer Stacked Product Stage: 6 Arched Pouches Behind + 4 Sealed Meal Trays Symmetrically In Front -->
-  <div id="hero-stage" class="hero-stage" aria-label="Jajaran produk unggulan PT Bhineka Jaya Sentosa">
-    <div class="hero-stage__inner">
-      <div class="hero-stage__back">
-        <div class="hero-pouch hero-pouch--outer hero-mob-hide">
-          <img src="assets/images/cutouts/snack-keripik-nangka.png" width="328" height="515" fetchpriority="high" loading="eager" decoding="async" alt="Keripik Nangka 50 gram" />
-        </div>
-        <div class="hero-pouch hero-pouch--mid">
-          <img src="assets/images/cutouts/snack-keripik-salak.png" width="310" height="506" loading="eager" decoding="async" alt="Keripik Salak 50 gram" />
-        </div>
-        <div class="hero-pouch hero-pouch--center">
-          <img src="assets/images/cutouts/snack-keripik-mangga.png" width="297" height="477" fetchpriority="high" loading="eager" decoding="async" alt="Keripik Mangga 50 gram" />
-        </div>
-        <div class="hero-pouch hero-pouch--center">
-          <img src="assets/images/cutouts/snack-keripik-pisang.png" width="284" height="458" fetchpriority="high" loading="eager" decoding="async" alt="Keripik Pisang 50 gram" />
-        </div>
-        <div class="hero-pouch hero-pouch--mid">
-          <img src="assets/images/cutouts/snack-keripik-edamame.png" width="311" height="518" loading="eager" decoding="async" alt="Keripik Edamame 50 gram" />
-        </div>
-        <div class="hero-pouch hero-pouch--outer hero-mob-hide">
-          <img src="assets/images/cutouts/snack-keripik-pepaya.png" width="307" height="499" loading="eager" decoding="async" alt="Keripik Pepaya 50 gram" />
-        </div>
-      </div>
-
-      <div class="hero-stage__front">
-        <div class="hero-tray hero-mob-hide">
-          <img src="assets/images/cutouts/makanan-opor-ayam.png" width="640" height="479" fetchpriority="high" loading="eager" decoding="async" alt="Nasi Siap Saji Opor Ayam 375 gram" />
-        </div>
-        <div class="hero-tray hero-tray--inner">
-          <img src="assets/images/cutouts/makanan-ikan-asam-manis.png" width="638" height="465" fetchpriority="high" loading="eager" decoding="async" alt="Nasi Siap Saji Ikan Asam Manis 375 gram" />
-        </div>
-        <div class="hero-tray hero-tray--inner">
-          <img src="assets/images/cutouts/makanan-sambal-goreng-daging.png" width="638" height="461" fetchpriority="high" loading="eager" decoding="async" alt="Nasi Siap Saji Sambal Goreng Daging 375 gram" />
-        </div>
-        <div class="hero-tray">
-          <img src="assets/images/cutouts/makanan-kare-ayam.png" width="615" height="428" fetchpriority="high" loading="eager" decoding="async" alt="Nasi Siap Saji Kare Ayam 375 gram" />
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======================= 4. #segmen — INTERACTIVE SEGMENT SHOWCASE ======================= -->
-<section id="segmen" class="bjs-section bjs-surface-ice" aria-labelledby="segmen-title">
-  <div class="bjs-container">
-    <div class="bjs-segmen-header">
-      <p class="bjs-eyebrow">Segmen Pasokan</p>
-      <h2 id="segmen-title" class="bjs-h2">Skema Pasokan Sesuai Kebutuhan Mitra</h2>
-      <p class="bjs-lead">Pilih jalur distribusi usaha Anda untuk melihat lini SKU prioritas, skema MOQ, dan cara pemesanan yang relevan.</p>
-    </div>
-
-    <div class="bjs-segmen-desktop">
-      <div id="segmen-tabs" class="bjs-segmen-tabs" role="tablist" aria-label="Segmen mitra pasokan"></div>
-      <div id="segmen-panel" class="bjs-segmen-panel" role="tabpanel"></div>
-    </div>
-
-    <div id="segmen-mobile" class="bjs-segmen-mobile"></div>
-  </div>
-</section>
-
-<!-- ======================= 5. #katalog — 11 SKU OPEN GRID & DETAIL MODAL ======================= -->
-<section id="katalog" class="bjs-section bjs-surface-white bjs-divider-top" aria-labelledby="katalog-title">
-  <div class="bjs-container">
-    <div class="bjs-katalog-top">
-      <div>
-        <p class="bjs-eyebrow">Katalog Produk</p>
-        <h2 id="katalog-title" class="bjs-h2">11 SKU Siap Distribusi</h2>
-        <p class="bjs-lead">Seluruh kemasan tampil utuh dengan spesifikasi gramasi, masa simpan, dan MOQ yang siap dikonfirmasi.</p>
-      </div>
-
-      <div id="katalog-filters" class="bjs-filter-group" role="tablist" aria-label="Filter kategori produk">
-        <button type="button" role="tab" data-cat="semua" aria-selected="true" class="bjs-filter-btn is-active">
-          Semua <span class="tabular-nums bjs-filter-count">(11)</span>
-        </button>
-        <button type="button" role="tab" data-cat="makanan" aria-selected="false" class="bjs-filter-btn">
-          Makanan <span class="tabular-nums bjs-filter-count">(4)</span>
-        </button>
-        <button type="button" role="tab" data-cat="ransum" aria-selected="false" class="bjs-filter-btn">
-          Ransum <span class="tabular-nums bjs-filter-count">(1)</span>
-        </button>
-        <button type="button" role="tab" data-cat="snacks" aria-selected="false" class="bjs-filter-btn">
-          Snacks <span class="tabular-nums bjs-filter-count">(6)</span>
+        <button id="hamburger-btn" type="button" class="hamburger-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Buka menu navigasi">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
         </button>
       </div>
     </div>
+  </header>
 
-    <div id="katalog-grid" class="bjs-katalog-grid"></div>
-    <div id="katalog-ransum" hidden></div>
-  </div>
-
-  <!-- Accessible Product Detail Modal -->
-  <div id="produk-modal" class="bjs-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-produk-title" aria-hidden="true">
-    <div class="bjs-modal">
-      <button id="produk-modal-close" type="button" class="bjs-modal__close" aria-label="Tutup rincian produk">
+  <!-- Mobile Navigation Drawer (< 960px) -->
+  <div id="mobile-overlay" class="mobile-overlay" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Menu navigasi mobile" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <span class="mobile-drawer-title">Menu Navigasi</span>
+      <button id="drawer-close-btn" type="button" class="drawer-close-btn" aria-label="Tutup menu navigasi">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
           <line x1="18" y1="6" x2="6" y2="18" />
           <line x1="6" y1="6" x2="18" y2="18" />
         </svg>
       </button>
-      <div id="produk-modal-content" class="bjs-modal__grid"></div>
     </div>
-  </div>
-</section>
+    <nav class="mobile-nav-list" aria-label="Tautan navigasi mobile">
+      <a href="#beranda" class="mobile-nav-link is-active">Beranda</a>
+      <a href="#segmen" class="mobile-nav-link">Segmen</a>
+      <a href="#katalog" class="mobile-nav-link">Katalog</a>
+      <a href="#tentang" class="mobile-nav-link">Tentang</a>
+      <a href="#standar" class="mobile-nav-link">Standar Proses</a>
+      <a href="#penawaran" class="mobile-nav-link">Penawaran &amp; Kontak</a>
+    </nav>
+    <div class="mobile-drawer-foot">
+      <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk." target="_blank" rel="noopener" class="btn btn--wa">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg> Hubungi WhatsApp
+      </a>
+    </div>
+  </aside>
 
-<!-- ======================= 6. #tentang — EDITORIAL SPLIT & 2x2 TYPOGRAPHIC METRICS ======================= -->
-<section id="tentang" class="bjs-section bjs-surface-ice bjs-divider-top bjs-tentang-section" aria-labelledby="tentang-title">
-  <div class="bjs-container">
-    <div class="bjs-tentang-grid">
-      <div class="bjs-tentang-copy">
-        <p class="bjs-eyebrow">Tentang PT Bhineka Jaya Sentosa</p>
-        <h2 id="tentang-title" class="bjs-h2">Distribusi Pangan Siap Simpan untuk Operasional &amp; Retail</h2>
-        <p>PT Bhineka Jaya Sentosa melayani pengadaan dan distribusi produk makanan siap saji retort, paket ransum lapangan, serta keripik buah vacuum-fried bagi mitra usaha di berbagai wilayah Indonesia.</p>
-        <p>Kami berfokus pada kepastian spesifikasi kemasan, kerapian pengelolaan stok gudang, serta fleksibilitas volume pasokan agar distributor, proyek lapangan, dan instansi dapat menjaga suplai tanpa ketergantungan fasilitas pendingin.</p>
+  <main id="utama">
+    <!-- ======================= 2. HERO (#beranda — REAL STUDIO WALNUT TABLE image2.jpeg) ======================= -->
+    <section id="beranda" class="hero">
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-        <div class="bjs-tentang-cta">
-          <a href="#standar" class="bjs-btn bjs-btn--blue-outline">
-            <span>Pelajari Standar Proses</span>
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="4" y1="10" x2="16" y2="10" />
-              <polyline points="11 5 16 10 11 15" />
-            </svg>
+      <div class="hero-copy">
+        <p class="hero-eyebrow">PT Bhineka Jaya Sentosa</p>
+        <h1 class="hero-title">Pasokan Makanan Siap Saji,<br />Ransum &amp; Snacks B2B</h1>
+        <p class="hero-subtitle">Distribusi produk pangan siap simpan retort, paket ransum lapangan, dan camilan buah renyah untuk distributor, proyek operasional, serta pengadaan institusi.</p>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk." target="_blank" rel="noopener" class="btn btn--wa">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg> Minta Penawaran WA
+          </a>
+          <a href="#katalog" class="btn btn--yellow-outline">
+            Lihat Katalog Produk <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
           </a>
         </div>
       </div>
 
-      <dl class="bjs-metrics-grid" aria-label="Ringkasan skala layanan BJS">
-        <div class="bjs-metric-cell">
-          <dt class="bjs-metric-value">11</dt>
-          <dd class="bjs-metric-desc">SKU aktif dalam 3 kategori (Makanan, Ransum, Snacks)</dd>
+      <!-- 2-Layer Overlapping Product Stage Seated on Dark Walnut Wood Table -->
+      <div class="hero-stage" aria-label="Jajaran 11 produk unggulan PT Bhineka Jaya Sentosa">
+        <div class="stage-back">
+          <div class="pouch-slot pouch-slot--outer-l">
+            <img src="assets/images/cutouts/snack-keripik-nangka.png" width="328" height="515" fetchpriority="high" loading="eager" decoding="async" alt="Keripik Nangka 50 gram" />
+          </div>
+          <div class="pouch-slot pouch-slot--mid-l mob-hide">
+            <img src="assets/images/cutouts/snack-keripik-salak.png" width="310" height="506" loading="eager" decoding="async" alt="Keripik Salak 50 gram" />
+          </div>
+          <div class="pouch-slot pouch-slot--center">
+            <img src="assets/images/cutouts/snack-keripik-mangga.png" width="297" height="477" fetchpriority="high" loading="eager" decoding="async" alt="Keripik Mangga 50 gram" />
+          </div>
+          <div class="pouch-slot pouch-slot--center mob-hide">
+            <img src="assets/images/cutouts/snack-keripik-pisang.png" width="284" height="458" fetchpriority="high" loading="eager" decoding="async" alt="Keripik Pisang 50 gram" />
+          </div>
+          <div class="pouch-slot pouch-slot--mid-r">
+            <img src="assets/images/cutouts/snack-keripik-edamame.png" width="311" height="518" loading="eager" decoding="async" alt="Keripik Edamame 50 gram" />
+          </div>
+          <div class="pouch-slot pouch-slot--outer-r mob-hide">
+            <img src="assets/images/cutouts/snack-keripik-pepaya.png" width="307" height="499" loading="eager" decoding="async" alt="Keripik Pepaya 50 gram" />
+          </div>
         </div>
-        <div class="bjs-metric-cell">
-          <dt class="bjs-metric-value">18 bln</dt>
-          <dd class="bjs-metric-desc">Daya simpan retort suhu ruang tanpa pendingin</dd>
-        </div>
-        <div class="bjs-metric-cell">
-          <dt class="bjs-metric-value">375 g / 50 g</dt>
-          <dd class="bjs-metric-desc">Standar kemasan tray siap saji &amp; pouch keripik</dd>
-        </div>
-        <div class="bjs-metric-cell">
-          <dt class="bjs-metric-value">B2B</dt>
-          <dd class="bjs-metric-desc">Melayani sampel, pengadaan karton, hingga proyek rutin</dd>
-        </div>
-      </dl>
-    </div>
-  </div>
-</section>
 
-<!-- ======================= 7A. #standar — STANDAR MUTU & PENGOLAHAN ======================= -->
-<section id="standar" class="bjs-section bjs-surface-white bjs-divider-top" aria-labelledby="standar-title">
-  <div class="bjs-container">
-    <div>
-      <p class="bjs-eyebrow">Standar Mutu &amp; Pengolahan</p>
-      <h2 id="standar-title" class="bjs-h2">Proses Pengolahan &amp; Kendali Mutu Terukur</h2>
-      <p class="bjs-lead">Setiap lini produk melalui tahapan pengolahan dan inspeksi kemasan sebelum dikirimkan ke gudang atau lokasi operasional mitra.</p>
-    </div>
-
-    <div class="bjs-standar-grid">
-      <figure>
-        <img src="assets/images/proses-sterilisasi-retort.webp" width="1024" height="575" loading="lazy" decoding="async"
-             alt="Operator memantau parameter mesin sterilisasi retort bertekanan terkontrol"
-             class="bjs-standar-photo" />
-        <figcaption class="bjs-standar-caption">
-          Unit sterilisasi retort bertekanan untuk pengolahan menu nasi siap saji dan ransum agar stabil disimpan di suhu ruang.
-        </figcaption>
-      </figure>
-
-      <ul class="bjs-standar-list">
-        <li class="bjs-standar-item">
-          <h3>Sterilisasi Retort Terkontrol</h3>
-          <p>Menu makanan siap saji 375 g dan komponen utama paket ransum diproses dengan sterilisasi suhu serta tekanan terukur dalam tray kedap, menjaga keamanan pangan hingga 18 bulan tanpa lemari pendingin.</p>
-        </li>
-        <li class="bjs-standar-item">
-          <h3>Vacuum Frying Suhu Rendah</h3>
-          <p>Enam varian keripik buah dan edamame diolah melalui penggorengan vakum bersuhu rendah sehingga tekstur renyah, warna alami buah, dan kerapatan standing pouch 50 g tetap terjaga.</p>
-        </li>
-        <li class="bjs-standar-item">
-          <h3>Inspeksi Segel &amp; Batch Sebelum Kirim</h3>
-          <p>Sebelum keluar gudang distribusi, setiap karton induk melewati pemeriksaan kerapatan segel kemasan, kelengkapan gramasi, kode produksi, dan kesesuaian tanggal kedaluwarsa.</p>
-        </li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ======================= 7B. #cara-pesan — HORIZONTAL 4-STEP STEPPER ======================= -->
-<section id="cara-pesan" class="bjs-section bjs-surface-tint bjs-divider-top" aria-labelledby="cara-pesan-title">
-  <div class="bjs-container">
-    <div>
-      <p class="bjs-eyebrow">Alur Pemesanan B2B</p>
-      <h2 id="cara-pesan-title" class="bjs-h2">Empat Langkah Pemesanan yang Jelas</h2>
-      <p class="bjs-lead">Proses terstruktur dari pemilihan SKU hingga pengiriman terjadwal agar tim pengadaan Anda mendapatkan kepastian cepat.</p>
-    </div>
-
-    <ol class="bjs-stepper">
-      <li class="bjs-step">
-        <div class="bjs-step__head">
-          <span class="bjs-step__num">01</span>
-          <span class="bjs-step__rail" aria-hidden="true"></span>
-        </div>
-        <h3 class="bjs-step__title">Pilih SKU &amp; Estimasi Qty</h3>
-        <p class="bjs-step__desc">Tentukan varian Makanan Siap Saji, Paket Ransum, atau Snacks Keripik serta perkiraan jumlah tray, set, atau karton yang dibutuhkan.</p>
-        <p class="bjs-step__output">
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="10" x2="16" y2="10"/><polyline points="11 5 16 10 11 15"/></svg>
-          Output: Daftar SKU siap dikonfirmasi
-        </p>
-      </li>
-
-      <li class="bjs-step">
-        <div class="bjs-step__head">
-          <span class="bjs-step__num">02</span>
-          <span class="bjs-step__rail" aria-hidden="true"></span>
-        </div>
-        <h3 class="bjs-step__title">Kirim Permintaan via WA / Form RFQ</h3>
-        <p class="bjs-step__desc">Kirim detail perusahaan, kategori produk, dan catatan kebutuhan melalui tombol WhatsApp atau form RFQ cepat di bagian bawah halaman.</p>
-        <p class="bjs-step__output">
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="10" x2="16" y2="10"/><polyline points="11 5 16 10 11 15"/></svg>
-          Output: Respon langsung tim penjualan B2B
-        </p>
-      </li>
-
-      <li class="bjs-step">
-        <div class="bjs-step__head">
-          <span class="bjs-step__num">03</span>
-          <span class="bjs-step__rail" aria-hidden="true"></span>
-        </div>
-        <h3 class="bjs-step__title">Terima Rincian Harga Grosir, MOQ &amp; Opsi Sampel</h3>
-        <p class="bjs-step__desc">Anda menerima penawaran harga sesuai tier volume, konfirmasi MOQ, status stok batch terbaru, serta opsi pengiriman paket sampel.</p>
-        <p class="bjs-step__output">
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="10" x2="16" y2="10"/><polyline points="11 5 16 10 11 15"/></svg>
-          Output: Penawaran tertulis transparan
-        </p>
-      </li>
-
-      <li class="bjs-step">
-        <div class="bjs-step__head">
-          <span class="bjs-step__num">04</span>
-          <span class="bjs-step__rail" aria-hidden="true"></span>
-        </div>
-        <h3 class="bjs-step__title">Konfirmasi Jadwal &amp; Pengiriman Terjadwal</h3>
-        <p class="bjs-step__desc">Pesanan dikemas rapi dalam karton induk standar distribusi dan dikirim sesuai jadwal armada menuju gudang atau lokasi proyek Anda.</p>
-        <p class="bjs-step__output">
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="10" x2="16" y2="10"/><polyline points="11 5 16 10 11 15"/></svg>
-          Output: Pasokan tiba tepat waktu
-        </p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ======================= 8. #penawaran — SOLID NAVY INTERACTIVE RFQ BAND ======================= -->
-<section id="penawaran" class="bjs-section bjs-surface-navy" aria-labelledby="penawaran-title">
-  <div class="bjs-container">
-    <div class="bjs-penawaran-grid">
-      <div>
-        <p class="bjs-eyebrow bjs-eyebrow--yellow">Penawaran &amp; Sampel B2B</p>
-        <h2 id="penawaran-title" class="bjs-h2 bjs-h2--white">Minta Penawaran Harga Grosir &amp; Sampel</h2>
-        <p class="bjs-penawaran-lead">Konsultasikan daftar harga karton, persyaratan MOQ, opsi pengiriman sampel SKU, dan jadwal pasokan berkala langsung bersama tim kami.</p>
-
-        <p class="bjs-penawaran-contact">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/>
-          </svg>
-          <span>+62 812-0000-0000</span>
-          <span aria-hidden="true">&middot;</span>
-          <span>Senin–Sabtu</span>
-        </p>
-
-        <div class="bjs-penawaran-actions">
-          <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20harga%20grosir%20dan%20informasi%20sampel%20produk."
-             target="_blank" rel="noopener" class="bjs-btn bjs-btn--lg bjs-btn--wa-solid">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/>
-            </svg>
-            <span>Chat WhatsApp Langsung</span>
-          </a>
-          <a href="#katalog" class="bjs-btn bjs-btn--lg bjs-btn--yellow-outline">
-            <span>Lihat Katalog</span>
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <line x1="4" y1="10" x2="16" y2="10" />
-              <polyline points="11 5 16 10 11 15" />
-            </svg>
-          </a>
+        <div class="stage-front">
+          <div class="tray-slot tray-slot--outer-l mob-hide">
+            <img src="assets/images/cutouts/makanan-opor-ayam.png" width="640" height="479" fetchpriority="high" loading="eager" decoding="async" alt="Nasi Siap Saji Opor Ayam 375 gram" />
+          </div>
+          <div class="tray-slot tray-slot--mid-l">
+            <img src="assets/images/cutouts/makanan-ikan-asam-manis.png" width="638" height="465" fetchpriority="high" loading="eager" decoding="async" alt="Nasi Siap Saji Ikan Asam Manis 375 gram" />
+          </div>
+          <div class="tray-slot tray-slot--ransum">
+            <img src="assets/images/cutouts/ransum-meal-tray.png" width="230" height="156" fetchpriority="high" loading="eager" decoding="async" alt="Sajian Paket Ransum Siap Saji" />
+          </div>
+          <div class="tray-slot tray-slot--mid-r">
+            <img src="assets/images/cutouts/makanan-sambal-goreng-daging.png" width="638" height="461" fetchpriority="high" loading="eager" decoding="async" alt="Nasi Siap Saji Sambal Goreng Daging 375 gram" />
+          </div>
+          <div class="tray-slot tray-slot--outer-r mob-hide">
+            <img src="assets/images/cutouts/makanan-kare-ayam.png" width="615" height="428" fetchpriority="high" loading="eager" decoding="async" alt="Nasi Siap Saji Kare Ayam 375 gram" />
+          </div>
         </div>
       </div>
 
-      <div class="bjs-rfq-card">
-        <h3 class="bjs-rfq-card__title">Form RFQ Cepat</h3>
-        <p class="bjs-rfq-card__sub">Isi ringkasan kebutuhan Anda untuk langsung diteruskan ke WhatsApp Sales BJS.</p>
+      <svg class="wave-divider wave-divider--hero" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,52 C360,-4 1080,92 1440,28 V80 H0 Z" />
+      </svg>
+    </section>
 
-        <form id="rfq-form" class="bjs-rfq-form" novalidate>
-          <div class="bjs-field">
-            <label for="rfq-nama">Nama / Perusahaan <span class="bjs-field-req" aria-hidden="true">*</span></label>
-            <input id="rfq-nama" type="text" required autocomplete="organization"
-                   placeholder="Contoh: Budi Santoso — PT Maju Logistik"
-                   class="bjs-input" aria-invalid="false" />
-            <p id="rfq-error" class="bjs-form-error" role="alert" hidden></p>
-          </div>
+    <!-- ======================= 3. SEGMEN (#segmen) ======================= -->
+    <section id="segmen" class="section-segmen" aria-labelledby="segmen-title">
+      <div class="container">
+        <div class="segmen-header">
+          <h2 id="segmen-title" class="section-heading">Pilih Skema Pasokan Usaha Anda</h2>
+          <p class="section-sub">Tiga jalur pasokan makanan siap saji, paket ransum, dan snacks yang disesuaikan dengan profil operasional mitra bisnis Anda.</p>
+        </div>
 
-          <div class="bjs-rfq-row-2">
-            <div class="bjs-field">
-              <label for="rfq-kategori">Kategori Diminati</label>
-              <select id="rfq-kategori" class="bjs-select">
-                <option value="Makanan Siap Saji">Makanan Siap Saji</option>
-                <option value="Paket Ransum">Paket Ransum</option>
-                <option value="Snacks Keripik">Snacks Keripik</option>
-                <option value="Campuran">Campuran</option>
-              </select>
+        <ul class="segmen-grid">
+          <li class="segmen-card">
+            <img src="assets/images/proses-pengemasan.webp" width="1024" height="551" loading="lazy" decoding="async" alt="Lini sortir dan pengemasan produk pangan siap distribusi" class="segmen-photo" />
+            <div class="segmen-body">
+              <span class="segmen-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v8h14v-8"/><path d="M10 20v-5h4v5"/></svg></span>
+              <h3 class="segmen-title">Distributor &amp; Retail</h3>
+              <p class="segmen-desc">Pasokan rutin karton grosir untuk keripik buah vacuum-fried dan makanan siap saji dengan ketersediaan stok terukur.</p>
+              <a href="#katalog" class="segmen-link">Lihat Katalog <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></a>
             </div>
+          </li>
 
-            <div class="bjs-field">
-              <label for="rfq-jumlah">Estimasi Jumlah</label>
-              <input id="rfq-jumlah" type="text" placeholder="Contoh: 100 tray / 5 karton" class="bjs-input" />
+          <li class="segmen-card">
+            <img src="assets/images/ransum-paket-siap-saji.webp" width="900" height="675" loading="lazy" decoding="async" alt="Susunan lengkap Paket Ransum Siap Saji untuk pengadaan institusi" class="segmen-photo" />
+            <div class="segmen-body">
+              <span class="segmen-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <h3 class="segmen-title">Institusi &amp; Pengadaan</h3>
+              <p class="segmen-desc">Penyediaan paket ransum siap konsumsi berdaya simpan 18 bulan untuk kebutuhan logistik instansi, darurat, dan pelatihan.</p>
+              <a href="#penawaran" class="segmen-link">Minta Penawaran <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></a>
             </div>
+          </li>
+
+          <li class="segmen-card">
+            <img src="assets/images/proses-penyegelan.webp" width="900" height="675" loading="lazy" decoding="async" alt="Proses penyegelan kemasan tray makanan siap saji secara higienis" class="segmen-photo" />
+            <div class="segmen-body">
+              <span class="segmen-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h20"/><path d="M4 20V9l6 4V9l6 4V4h4v16"/></svg></span>
+              <h3 class="segmen-title">Proyek &amp; Operasional</h3>
+              <p class="segmen-desc">Suplai konsumsi siap saji untuk lokasi kerja jarak jauh, tim lapangan, perkebunan, maupun proyek konstruksi.</p>
+              <a href="#penawaran" class="segmen-link">Konsultasi Pasokan <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================= 4. KATALOG (#katalog — AUTO-SLIDE CAROUSEL) ======================= -->
+    <section id="katalog" class="section-katalog" aria-labelledby="katalog-title">
+      <div class="container katalog-inner">
+        <div class="katalog-top">
+          <div>
+            <h2 id="katalog-title" class="section-heading">Produk Kami</h2>
+            <p class="section-sub">Pilihan lengkap 11 SKU Makanan Siap Saji, Paket Ransum, dan Snacks siap distribusi.</p>
           </div>
 
-          <div class="bjs-field">
-            <label for="rfq-catatan">Catatan Singkat (opsional)</label>
-            <textarea id="rfq-catatan" rows="2" placeholder="Contoh: Butuh sampel produk terlebih dahulu, lokasi kirim Bekasi" class="bjs-textarea"></textarea>
+          <div class="filter-bar" role="tablist" aria-label="Filter kategori produk">
+            <button type="button" role="tab" aria-selected="true" data-filter="semua" class="filter-pill is-active">
+              Semua <span class="tabular-nums">(11)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="makanan" class="filter-pill">
+              Makanan <span class="tabular-nums">(4)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="ransum" class="filter-pill">
+              Ransum <span class="tabular-nums">(1)</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-filter="snacks" class="filter-pill">
+              Snacks <span class="tabular-nums">(6)</span>
+            </button>
           </div>
+        </div>
 
-          <button type="submit" class="bjs-btn bjs-btn--lg bjs-btn--wa-solid bjs-btn--full">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/>
-            </svg>
-            <span>Kirim Permintaan via WhatsApp</span>
+        <div id="katalog-carousel" class="carousel-wrap" role="region" aria-roledescription="carousel" aria-label="Katalog produk PT Bhineka Jaya Sentosa">
+          <ul id="katalog-track" class="carousel-track">
+          <li class="product-slide" data-category="snacks">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Keripik%20Nangka%20(Snacks%20%C2%B7%2050%20g%20%C2%B7%20Vacuum-Fried)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/snack-keripik-nangka.png" width="328" height="515" loading="eager" decoding="async" alt="Kemasan pouch Keripik Nangka 50 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Snacks · 50 g · Vacuum-Fried</p>
+                  <h3 class="product-name">Keripik Nangka</h3>
+                  <p class="product-desc">Keripik buah nangka matang renyah olahan suhu rendah, dikemas dalam standing pouch kedap udara.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="snacks">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Keripik%20Salak%20(Snacks%20%C2%B7%2050%20g%20%C2%B7%20Vacuum-Fried)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/snack-keripik-salak.png" width="310" height="506" loading="eager" decoding="async" alt="Kemasan pouch Keripik Salak 50 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Snacks · 50 g · Vacuum-Fried</p>
+                  <h3 class="product-name">Keripik Salak</h3>
+                  <p class="product-desc">Camilan salak pilihan bertekstur garing dengan rasa manis-asam alami, siap jual untuk jaringan retail.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="snacks">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Keripik%20Pisang%20(Snacks%20%C2%B7%2050%20g%20%C2%B7%20Vacuum-Fried)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/snack-keripik-pisang.png" width="284" height="458" loading="eager" decoding="async" alt="Kemasan pouch Keripik Pisang 50 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Snacks · 50 g · Vacuum-Fried</p>
+                  <h3 class="product-name">Keripik Pisang</h3>
+                  <p class="product-desc">Potongan pisang renyah dengan kematangan seragam, praktis untuk pasokan retail modern dan hampers.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="snacks">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Keripik%20Edamame%20(Snacks%20%C2%B7%2050%20g%20%C2%B7%20Vacuum-Fried)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/snack-keripik-edamame.png" width="311" height="518" loading="eager" decoding="async" alt="Kemasan pouch Keripik Edamame 50 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Snacks · 50 g · Vacuum-Fried</p>
+                  <h3 class="product-name">Keripik Edamame</h3>
+                  <p class="product-desc">Camilan kacang edamame utuh renyah bercita rasa gurih ringan, cocok untuk segmen camilan modern.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="snacks">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Keripik%20Pepaya%20(Snacks%20%C2%B7%2050%20g%20%C2%B7%20Vacuum-Fried)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/snack-keripik-pepaya.png" width="307" height="499" loading="eager" decoding="async" alt="Kemasan pouch Keripik Pepaya 50 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Snacks · 50 g · Vacuum-Fried</p>
+                  <h3 class="product-name">Keripik Pepaya</h3>
+                  <p class="product-desc">Keripik buah pepaya pilihan dengan warna alami dan tekstur ringan, dikemas rapi untuk distribusi luas.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="snacks">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Keripik%20Mangga%20(Snacks%20%C2%B7%2050%20g%20%C2%B7%20Vacuum-Fried)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/snack-keripik-mangga.png" width="297" height="477" loading="eager" decoding="async" alt="Kemasan pouch Keripik Mangga 50 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Snacks · 50 g · Vacuum-Fried</p>
+                  <h3 class="product-name">Keripik Mangga</h3>
+                  <p class="product-desc">Keripik mangga tropis manis segar yang diolah higienis, tersedia untuk pemesanan karton dan grosir.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="makanan">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Nasi%20Opor%20Ayam%20(Makanan%20%C2%B7%20375%20g%20%C2%B7%2018%20Bulan)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/makanan-opor-ayam.png" width="640" height="479" loading="eager" decoding="async" alt="Kemasan tray Nasi Siap Saji Opor Ayam 375 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Makanan · 375 g · 18 Bulan</p>
+                  <h3 class="product-name">Nasi Opor Ayam</h3>
+                  <p class="product-desc">Nasi siap saji dengan opor ayam berbumbu gurih dalam tray retort kedap, praktis dihangatkan.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="makanan">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Nasi%20Ikan%20Asam%20Manis%20(Makanan%20%C2%B7%20375%20g%20%C2%B7%2018%20Bulan)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/makanan-ikan-asam-manis.png" width="638" height="465" loading="eager" decoding="async" alt="Kemasan tray Nasi Siap Saji Ikan Asam Manis 375 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Makanan · 375 g · 18 Bulan</p>
+                  <h3 class="product-name">Nasi Ikan Asam Manis</h3>
+                  <p class="product-desc">Sajian nasi dengan fillet ikan saus asam manis segar, tahan simpan suhu ruang tanpa lemari pendingin.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="makanan">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Nasi%20Sambal%20Goreng%20Daging%20(Makanan%20%C2%B7%20375%20g%20%C2%B7%2018%20Bulan)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/makanan-sambal-goreng-daging.png" width="638" height="461" loading="eager" decoding="async" alt="Kemasan tray Nasi Siap Saji Sambal Goreng Daging 375 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Makanan · 375 g · 18 Bulan</p>
+                  <h3 class="product-name">Nasi Sambal Goreng Daging</h3>
+                  <p class="product-desc">Menu daging sapi bumbu sambal goreng khas Nusantara, siap distribusi untuk pengadaan dan proyek.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="makanan">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Nasi%20Kare%20Ayam%20(Makanan%20%C2%B7%20375%20g%20%C2%B7%2018%20Bulan)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/makanan-kare-ayam.png" width="615" height="428" loading="eager" decoding="async" alt="Kemasan tray Nasi Siap Saji Kare Ayam 375 gram" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Makanan · 375 g · 18 Bulan</p>
+                  <h3 class="product-name">Nasi Kare Ayam</h3>
+                  <p class="product-desc">Nasi retort lengkap dengan potongan daging ayam berkuah kare rempah yang kaya dan praktis.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          <li class="product-slide" data-category="ransum">
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20penawaran%20produk%20Paket%20Ransum%20Siap%20Saji%20(Ransum%20%C2%B7%20Paket%20Lengkap%20%C2%B7%2018%20Bulan)." target="_blank" rel="noopener" class="product-card">
+              <img src="assets/images/cutouts/ransum-paket-siap-saji.png" width="768" height="608" loading="eager" decoding="async" alt="Komponen lengkap Paket Ransum Siap Saji untuk operasional dan institusi" class="product-cutout" />
+              <div class="product-card-foot">
+                <div class="product-info">
+                  <p class="product-meta tabular-nums">Ransum · Paket Lengkap · 18 Bulan</p>
+                  <h3 class="product-name">Paket Ransum Siap Saji</h3>
+                  <p class="product-desc">Paket ransum lapangan berisi menu utama retort, pemanas portabel, biskuit energi, minuman serbuk, dan alat makan.</p>
+                </div>
+                <span class="product-wa-circle" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+              </div>
+            </a>
+          </li>
+          </ul>
+
+          <button id="carousel-prev" type="button" class="carousel-arrow carousel-arrow--prev" aria-label="Produk sebelumnya">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button id="carousel-next" type="button" class="carousel-arrow carousel-arrow--next" aria-label="Produk berikutnya">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
           </button>
 
-          <div id="rfq-status" class="bjs-rfq-status" role="status" hidden>
-            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.7-9.3a1 1 0 0 0-1.4-1.4L9 10.6 7.7 9.3a1 1 0 0 0-1.4 1.4l2 2a1 1 0 0 0 1.4 0l4-4Z" clip-rule="evenodd"/>
-            </svg>
-            <span>Ringkasan RFQ siap dikirim. Jika jendela WhatsApp tidak terbuka otomatis, <a id="rfq-status-link" href="#" target="_blank" rel="noopener">klik di sini untuk membuka WhatsApp</a>.</span>
+          <div id="carousel-controls" class="carousel-controls-bar">
+            <div id="carousel-dots" class="carousel-dots" aria-label="Indikator posisi katalog"></div>
           </div>
-        </form>
+        </div>
+      </div>
+
+      <svg class="wave-divider wave-divider--bottom katalog-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,46 C420,-8 1020,86 1440,20 V80 H0 Z" />
+      </svg>
+    </section>
+
+    <!-- ======================= 5. TENTANG (#tentang) ======================= -->
+    <section id="tentang" class="section-tentang" aria-labelledby="tentang-title">
+      <img src="assets/images/proses-sterilisasi-retort.webp" width="1024" height="575" loading="lazy" decoding="async" aria-hidden="true" alt="" class="tentang-bg" />
+
+      <div class="container tentang-inner">
+        <div class="tentang-grid">
+          <div>
+            <h2 id="tentang-title" class="tentang-title">Lebih dari Sekadar<br />Distribusi Pangan</h2>
+            <p class="tentang-copy">PT Bhineka Jaya Sentosa hadir menyediakan pasokan produk makanan siap saji retort, paket ransum lapangan, dan camilan keripik buah berkualitas untuk memenuhi kebutuhan usaha di seluruh Indonesia.</p>
+            <p class="tentang-copy">Dengan sistem penanganan stok yang rapi serta spesifikasi kemasan tahan simpan, kami membantu mitra distributor, tim proyek, dan pengadaan institusi mendapatkan suplai yang konsisten serta tepat jadwal.</p>
+
+            <div class="tentang-actions">
+              <a href="#katalog" class="btn btn--white-solid">
+                Jelajahi Katalog <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+              <a href="#penawaran" class="btn btn--yellow-outline">
+                Minta Penawaran
+              </a>
+            </div>
+          </div>
+
+          <ul class="glass-grid">
+            <li class="glass-card">
+              <span class="glass-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg></span>
+              <h3 class="glass-card-title">Sterilisasi Retort 18 Bulan</h3>
+              <p class="glass-card-desc">Menu makanan siap saji dan paket ransum diproses secara steril sehingga stabil disimpan di suhu ruang tanpa pendingin.</p>
+            </li>
+            <li class="glass-card">
+              <span class="glass-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span>
+              <h3 class="glass-card-title">Kemasan Siap Distribusi</h3>
+              <p class="glass-card-desc">Tray retort tahan benturan dan standing pouch kedap udara memudahkan penyimpanan gudang serta pengiriman jarak jauh.</p>
+            </li>
+            <li class="glass-card">
+              <span class="glass-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>
+              <h3 class="glass-card-title">11 SKU Siap Pasok</h3>
+              <p class="glass-card-desc">Mencakup 4 varian nasi siap saji Nusantara, 1 paket ransum operasional lengkap, dan 6 varian keripik buah serta edamame.</p>
+            </li>
+            <li class="glass-card">
+              <span class="glass-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="1"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+              <h3 class="glass-card-title">Skala Pesanan Fleksibel</h3>
+              <p class="glass-card-desc">Mendukung permintaan sampel produk, pembelian karton rutin untuk distributor, hingga pemenuhan volume pengadaan besar.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <svg class="wave-divider wave-divider--bottom tentang-wave-bottom" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,52 C360,-4 1080,92 1440,28 V80 H0 Z" />
+      </svg>
+    </section>
+
+    <!-- ======================= 6. STANDAR PROSES (#standar — 4 ELEVATED FLOW CARDS) ======================= -->
+    <section id="standar" class="section-standar" aria-labelledby="standar-title">
+      <div class="container standar-inner">
+        <div class="standar-head">
+          <p class="section-eyebrow">Alur Kerja &amp; Kendali Mutu</p>
+          <h2 id="standar-title" class="section-heading">Standar Proses &amp; Alur Pemesanan</h2>
+          <p class="section-sub">Empat tahap kendali mutu dan pemesanan B2B yang terukur dari proses pengolahan hingga pengiriman terjadwal ke gudang mitra.</p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <div class="step-top">
+              <span class="step-badge step-badge--blue" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span>
+              <span class="step-num tabular-nums" aria-hidden="true">01</span>
+            </div>
+            <h3 class="step-title">Pengolahan Terkontrol</h3>
+            <p class="step-desc">Sterilisasi retort tertutup dan penggorengan vakum menjaga rasa, tekstur, serta kestabilan pangan di suhu ruang.</p>
+            <div class="step-foot">
+              <span class="step-chip step-chip--blue">Standar Retort &amp; Vakum</span>
+            </div>
+            <span class="step-connector" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></span>
+          </li>
+
+          <li class="step-card step-card--green">
+            <div class="step-top">
+              <span class="step-badge step-badge--green" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <span class="step-num tabular-nums" aria-hidden="true">02</span>
+            </div>
+            <h3 class="step-title">Inspeksi Segel &amp; Batch</h3>
+            <p class="step-desc">Setiap karton diperiksa kelayakan segel, gramasi, kode produksi, dan masa kedaluwarsa sebelum keluar dari gudang.</p>
+            <div class="step-foot">
+              <span class="step-chip step-chip--green">QC Segel &amp; Batch</span>
+            </div>
+            <span class="step-connector" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></span>
+          </li>
+
+          <li class="step-card">
+            <div class="step-top">
+              <span class="step-badge step-badge--blue" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+              <span class="step-num tabular-nums" aria-hidden="true">03</span>
+            </div>
+            <h3 class="step-title">Penawaran Cepat &amp; Jelas</h3>
+            <p class="step-desc">Kirim pilihan SKU dan estimasi volume via WhatsApp untuk mendapatkan rincian harga grosir serta MOQ transparan.</p>
+            <div class="step-foot">
+              <span class="step-chip step-chip--blue">Estimasi Harga &amp; MOQ</span>
+            </div>
+            <span class="step-connector" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></span>
+          </li>
+
+          <li class="step-card step-card--green">
+            <div class="step-top">
+              <span class="step-badge step-badge--green" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="1"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
+              <span class="step-num tabular-nums" aria-hidden="true">04</span>
+            </div>
+            <h3 class="step-title">Pengiriman Terjadwal</h3>
+            <p class="step-desc">Pengemasan karton induk rapi dan koordinasi armada logistik memastikan pasokan tiba tepat waktu di lokasi mitra.</p>
+            <div class="step-foot">
+              <span class="step-chip step-chip--green">Armada Logistik B2B</span>
+            </div>
+          </li>
+        </ol>
+
+        <div class="standar-cta-bar">
+          <div class="standar-cta-copy">
+            <strong>Ingin mulai dari pengecekan stok &amp; sampel?</strong>
+            <span>Hubungi tim kami untuk konfirmasi ketersediaan SKU, permintaan sampel, dan skema pengiriman B2B.</span>
+          </div>
+          <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20menanyakan%20pengecekan%20stok%2C%20sampel%20produk%2C%20dan%20estimasi%20MOQ." target="_blank" rel="noopener" class="btn btn--wa">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg> Konsultasi via WA
+          </a>
+        </div>
+      </div>
+
+      <svg class="wave-divider wave-divider--bottom standar-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,48 C360,-6 1080,86 1440,22 V80 H0 Z" />
+      </svg>
+    </section>
+
+    <!-- ======================= 7. PENAWARAN (#penawaran — WAREHOUSE B2B image1.jpeg) ======================= -->
+    <section id="penawaran" class="section-penawaran" aria-labelledby="penawaran-title">
+      <img src="assets/images/image1.jpeg" width="2688" height="1512" loading="lazy" decoding="async" aria-hidden="true" alt="" class="penawaran-bg" />
+      <div class="penawaran-overlay" aria-hidden="true"></div>
+
+      <div class="container penawaran-inner">
+        <div class="penawaran-grid">
+          <div>
+            <p class="penawaran-eyebrow">PT Bhineka Jaya Sentosa</p>
+            <h2 id="penawaran-title" class="penawaran-title">Siap Penuhi Kebutuhan<br />Pasokan Bisnis Anda</h2>
+            <p class="penawaran-sub">Konsultasikan kebutuhan katalog, permintaan sampel produk, harga grosir karton, dan jadwal pengiriman bersama tim kami.</p>
+
+            <div class="penawaran-actions">
+              <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk." target="_blank" rel="noopener" class="btn btn--wa-bright">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg> Konsultasi via WhatsApp
+              </a>
+              <a href="#katalog" class="btn btn--yellow-outline">
+                Lihat Katalog <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="penawaran-card">
+            <h3 class="penawaran-card-title">Informasi Layanan &amp; Penawaran B2B</h3>
+            <ul class="penawaran-list">
+              <li class="penawaran-row">
+                <span class="penawaran-row-icon" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+                <div>
+                  <span class="penawaran-label">WhatsApp Sales</span>
+                  <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk." target="_blank" rel="noopener" class="penawaran-val tabular-nums">+62 812-0000-0000</a>
+                </div>
+              </li>
+              <li class="penawaran-row">
+                <span class="penawaran-row-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></svg></span>
+                <div>
+                  <span class="penawaran-label">Email Resmi</span>
+                  <a href="mailto:info@bhinekajayasentosa.co.id" class="penawaran-val">info@bhinekajayasentosa.co.id</a>
+                </div>
+              </li>
+              <li class="penawaran-row">
+                <span class="penawaran-row-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+                <div>
+                  <span class="penawaran-label">Jam Operasional</span>
+                  <span class="penawaran-val tabular-nums">Senin – Jumat: 08.00 – 17.00 WIB · Sabtu: 08.00 – 13.00 WIB</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <svg class="wave-divider wave-divider--bottom penawaran-wave-top" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,42 C420,-4 1020,66 1440,18 V60 H0 Z" />
+      </svg>
+    </section>
+
+    <div class="penawaran-white-ribbon" aria-hidden="true">
+      <svg class="wave-divider footer-wave-cut" viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path fill="currentColor" d="M0,18 C420,66 1020,-4 1440,42 V60 H0 Z" />
+      </svg>
+    </div>
+  </main>
+
+  <!-- ======================= 8. FOOTER ======================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="brand-badge">
+          <img src="assets/logo-bjs.png" width="411" height="385" loading="lazy" decoding="async" alt="PT Bhineka Jaya Sentosa" />
+        </span>
+        <p class="footer-desc">Penyedia dan mitra distribusi makanan siap saji retort, paket ransum operasional, serta camilan keripik buah untuk pasar B2B di seluruh Indonesia.</p>
+      </div>
+
+      <nav aria-labelledby="ftr-navigasi">
+        <h2 id="ftr-navigasi" class="footer-heading">Navigasi</h2>
+        <ul class="footer-links">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#segmen">Segmen Pasokan</a></li>
+          <li><a href="#katalog">Katalog Produk</a></li>
+          <li><a href="#tentang">Tentang Kami</a></li>
+          <li><a href="#standar">Standar Proses</a></li>
+          <li><a href="#penawaran">Penawaran &amp; Kontak</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-labelledby="ftr-kategori">
+        <h2 id="ftr-kategori" class="footer-heading">Kategori Produk</h2>
+        <ul class="footer-links">
+          <li><a href="#katalog" data-filter-target="makanan">Makanan Siap Saji (4 SKU)</a></li>
+          <li><a href="#katalog" data-filter-target="ransum">Paket Ransum Siap Saji (1 SKU)</a></li>
+          <li><a href="#katalog" data-filter-target="snacks">Snacks Keripik Buah (6 SKU)</a></li>
+          <li><a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk." target="_blank" rel="noopener">Permintaan Daftar Harga</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h2 class="footer-heading">Kontak Kami</h2>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span>Kawasan Pergudangan &amp; Niaga Industri, Blok B No. 12, Bekasi, Jawa Barat 17530</span>
+          </li>
+          <li class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></svg></span>
+            <a href="mailto:info@bhinekajayasentosa.co.id">info@bhinekajayasentosa.co.id</a>
+          </li>
+          <li class="footer-contact-item">
+            <span class="footer-contact-icon" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg></span>
+            <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk." target="_blank" rel="noopener" class="tabular-nums">+62 812-0000-0000</a>
+          </li>
+        </ul>
       </div>
     </div>
-  </div>
-</section>
 
-</main>
-
-<!-- ======================= 9. FOOTER (#06293E) ======================= -->
-<footer class="bjs-footer">
-  <div class="bjs-container bjs-footer__main">
-    <div>
-      <a href="#beranda" class="bjs-footer__logo-pill" aria-label="PT Bhineka Jaya Sentosa — kembali ke atas">
-        <img src="assets/logo-bjs.png" width="435" height="409" loading="lazy" decoding="async" alt="PT Bhineka Jaya Sentosa" />
-      </a>
-      <p class="bjs-footer__desc">PT Bhineka Jaya Sentosa menyediakan pasokan makanan siap saji retort, paket ransum lapangan, dan camilan keripik buah vacuum-fried untuk kebutuhan B2B. Kami melayani pembelian sampel, pengadaan karton grosir, hingga distribusi proyek terjadwal.</p>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 PT Bhineka Jaya Sentosa. Hak cipta dilindungi.</p>
+        <p class="tabular-nums">Senin – Jumat: 08.00 – 17.00 WIB · Sabtu: 08.00 – 13.00 WIB</p>
+      </div>
     </div>
+  </footer>
 
-    <nav aria-labelledby="ftr-navigasi">
-      <h2 id="ftr-navigasi" class="bjs-footer__heading">Navigasi</h2>
-      <ul class="bjs-footer__links">
-        <li><a href="#beranda">Beranda</a></li>
-        <li><a href="#segmen">Segmen</a></li>
-        <li><a href="#katalog">Katalog</a></li>
-        <li><a href="#tentang">Tentang</a></li>
-        <li><a href="#standar">Standar Proses</a></li>
-        <li><a href="#cara-pesan">Cara Pesan</a></li>
-      </ul>
-    </nav>
-
-    <nav aria-labelledby="ftr-kategori">
-      <h2 id="ftr-kategori" class="bjs-footer__heading">Kategori Produk</h2>
-      <ul class="bjs-footer__links">
-        <li><a href="#katalog" data-filter-katalog="makanan">Makanan Siap Saji</a></li>
-        <li><a href="#katalog" data-filter-katalog="ransum">Paket Ransum</a></li>
-        <li><a href="#katalog" data-filter-katalog="snacks">Snacks Keripik</a></li>
-        <li><a href="#penawaran" data-go-rfq="true">Minta Daftar Harga</a></li>
-      </ul>
-    </nav>
-
-    <div>
-      <h2 class="bjs-footer__heading">Kontak &amp; Lokasi</h2>
-      <ul class="bjs-footer__contact">
-        <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z" />
-            <circle cx="12" cy="10" r="3" />
-          </svg>
-          <span>Kawasan Pergudangan &amp; Niaga Industri, Blok B No. 12, Bekasi, Jawa Barat 17530</span>
-        </li>
-        <li>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="2" y="4" width="20" height="16" rx="2" />
-            <path d="m22 7-10 6L2 7" />
-          </svg>
-          <a href="mailto:info@bhinekajayasentosa.co.id">info@bhinekajayasentosa.co.id</a>
-        </li>
-        <li>
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/>
-          </svg>
-          <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk." target="_blank" rel="noopener" class="tabular-nums">+62 812-0000-0000</a>
-        </li>
-      </ul>
-    </div>
+  <!-- ======================= FLOATING STACK ======================= -->
+  <div class="floating-stack">
+    <button id="back-to-top" type="button" class="back-to-top" aria-label="Kembali ke atas">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+    </button>
+    <a href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk." target="_blank" rel="noopener" class="wa-float" aria-label="Chat WhatsApp PT Bhineka Jaya Sentosa">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/></svg>
+      <span class="wa-float-label">Chat WhatsApp</span>
+    </a>
   </div>
-
-  <div class="bjs-footer__bottom">
-    <div class="bjs-container bjs-footer__bar">
-      <p>&copy; 2026 PT Bhineka Jaya Sentosa. Hak cipta dilindungi.</p>
-      <p class="tabular-nums">Senin – Jumat: 08.00 – 17.00 WIB &middot; Sabtu: 08.00 – 13.00 WIB</p>
-    </div>
-  </div>
-</footer>
-
-<!-- ======================= 10. FLOATING ACTIONS (HIDDEN OVER HERO, REVEALED ON SCROLL) ======================= -->
-<div id="bjs-float-stack" class="bjs-float-stack">
-  <button id="bjs-scroll-top" type="button" class="bjs-float-top" aria-label="Kembali ke atas">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <line x1="12" y1="19" x2="12" y2="5" />
-      <polyline points="5 12 12 5 19 12" />
-    </svg>
-  </button>
-  <a class="bjs-float-wa"
-     href="https://wa.me/6281200000000?text=Halo%20PT%20Bhineka%20Jaya%20Sentosa%2C%20saya%20ingin%20meminta%20informasi%20penawaran%20produk."
-     target="_blank" rel="noopener"
-     aria-label="Chat WhatsApp PT Bhineka Jaya Sentosa">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.17h-.01a8.23 8.23 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.23 8.25-8.23 2.2 0 4.27.86 5.83 2.41a8.19 8.19 0 0 1 2.41 5.83c0 4.54-3.7 8.25-8.24 8.25Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.09-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.87.85-.87 2.07s.9 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.15-1.18-.06-.11-.23-.17-.48-.29Z"/>
-    </svg>
-    <span class="bjs-float-wa__label">Chat WhatsApp</span>
-  </a>
-</div>
-
 </body>
 </html>
